@@ -1,19 +1,7 @@
 # Day 16 Exception Handling and Stream API
 
-This folder contains the three set demonstrations for the supplied Hexaware Java Track Day 16 assignment.
+Three set demonstrations for Hexaware Java Track Day 16.
 
-## Run
+Run with JDK 21+: `javac Day16.java` then `java Day16`.
 
-Requires JDK 21 or later.
-
-```bash
-javac Day16.java
-java Day16
-```
-
-## Implementation notes
-
-- Uses in-memory sample data for repeatable demonstrations.
-- Day 17 includes JDBC DAO and transaction patterns; connect the code to a configured MySQL database and create the named procedures/views before running database operations.
-- Day 18 demonstrates the business logic and test scenarios. Formal JUnit 5, Mockito and JaCoCo reports require a test framework build configuration and are not claimed as generated here.
-- Timings are environment-dependent; compare them on your own machine.
+Day 17 includes JDBC DAO and transaction patterns that require a configured MySQL database, procedures and views. Day 18 includes executable assertions and Mockito/JUnit test design guidance; formal JUnit/Mockito/JaCoCo runs require a test build configuration.
